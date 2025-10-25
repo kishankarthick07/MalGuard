@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+python-socketio
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+APScheduler
+python-dotenv
+pydantic
